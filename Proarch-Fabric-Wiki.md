@@ -20,19 +20,18 @@ https://github.com/akkleine1986/ProarchFabricLabs/wiki/Proarch-Fabric-Wiki
 **Event Connection Information**
 
 Event Hub namespace:
-ehns-905e70-fabricworkshop
+ehns-12e4d5-fabricworkshop
 
 Event Hub:
 stockeventhub
  
 SAS Name:
-stockeventhub_sas
+fabric
  
 SAS Key:
-Xtk+NqwkY4H7bH+ptSPr0u2Nc7nieoPQK+AEhEbY56Q=
+H+2j/eyKibgTP5STK7DMDek9kpDHqrow4+AEhCFyQDQ=
  
-Consumer Group: calian-* 
-(Use the number assigned. i.e. calian-1)  
+Consumer Group: your ProArch username (before the @ of your email)
 
 **Notable Resources:**
   
