@@ -68,3 +68,4 @@ https://community.fabric.microsoft.com/t5/custom/page/page-id/CareerHubPage?ocid
 
 <img width="263" alt="Screenshot 2024-06-19 125130" src="https://github.com/akkleine1986/TorontoCalianLabs/assets/106694447/65661cee-3c8d-418e-963d-6cf2c6ce2c82">
 
+<img width="263" alt="Screenshot 2024-06-19 125130" src="https://github.com/user-attachments/assets/d82882b7-6ea9-41ad-be83-f2a2ecfe1d14">
