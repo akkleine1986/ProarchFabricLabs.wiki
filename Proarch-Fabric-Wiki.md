@@ -61,7 +61,7 @@ https://aka.ms/dreams
 &nbsp;
 
 Fabric Career Hub
-https://www.microsoft.com/en-us/microsoft-fabric/capacity-estimator?msockid=03e3437535a96f4f28c5569f347e6e2c
+https://community.fabric.microsoft.com/t5/custom/page/page-id/CareerHubPage?ocid=fabric24_careerhub_pbi_careerhubblog_clp
 &nbsp;
 &nbsp;
 
